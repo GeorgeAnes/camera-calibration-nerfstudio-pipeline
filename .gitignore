@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Private/raw image datasets
+dataset_*/images/
+data/private/
+
+# Large generated visualizations
+*.html
+*.ply
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
